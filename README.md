@@ -21,6 +21,7 @@ Dans le dossier du projet, avec Python 3 :
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install .
+python -m pip install -r requis.txt .
 ```
 
 Les dépendances `gmpy2` (calcul sur les grands entiers) et `pyasn1` (encodage ASN.1) sont déclarées dans `setup.py`.
